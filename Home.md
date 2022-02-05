@@ -8,7 +8,7 @@ sqlExceptionhandler처리
 
 
 
-Dto <-> Entity Mapping Naming Rule
+### Dto <-> Entity Mapping Naming Rule
 - `Dto`Class에서 `XxxDto of ( XxxEntity entity )`
 - `Entity`Class에서 `XxxEntity toEntity ( XxxDto dto)`
 
