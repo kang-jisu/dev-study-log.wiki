@@ -23,3 +23,5 @@ Java에서 외부 프로세스를 실행할 때 https://d2.naver.com/helloworld/
 Java EE 와 스프링의 관계 https://okky.kr/article/415474
 
  intellij 에서 json 을 class object Dto 자동 생성 Plugin 소개 https://idlecomputer.tistory.com/332?category=791973
+
+resolver, interceptor, filter, converter https://prolog.techcourse.co.kr/studylogs/1337
