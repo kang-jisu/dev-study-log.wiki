@@ -25,3 +25,5 @@ Java EE 와 스프링의 관계 https://okky.kr/article/415474
  intellij 에서 json 을 class object Dto 자동 생성 Plugin 소개 https://idlecomputer.tistory.com/332?category=791973
 
 resolver, interceptor, filter, converter https://prolog.techcourse.co.kr/studylogs/1337
+
+https://github.com/boyd-dev/SimpleSpringBootBoard
