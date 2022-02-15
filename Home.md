@@ -29,3 +29,4 @@ resolver, interceptor, filter, converter https://prolog.techcourse.co.kr/studylo
 oauth
 https://github.com/boyd-dev/SimpleSpringBootBoard
 http://yoonbumtae.com/?p=3000
+https://www.youtube.com/watch?v=VDyY0RZAYtE&list=PL93mKxaRDidERCyMaobSLkvSPzYtIk0Ah&index=28
