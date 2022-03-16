@@ -32,3 +32,5 @@ http://yoonbumtae.com/?p=3000
 https://www.youtube.com/watch?v=VDyY0RZAYtE&list=PL93mKxaRDidERCyMaobSLkvSPzYtIk0Ah&index=28
 
 교육과정보면서 공부주제정하기 https://storage.googleapis.com/static.fastcampus.co.kr/prod/uploads/202202/174638-585/[%EC%A0%9C%EB%A1%9C%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%8A%A4%EC%BF%A8-1%EA%B8%B0]-%EA%B5%90%EC%9C%A1%EA%B3%BC%EC%A0%95-%EC%86%8C%EA%B0%9C%EC%84%9C-%EB%B8%8C%EB%A1%9C%EC%8A%88%EC%96%B4.pdf
+
+프록시, 로드밸런서, 등등 차이 
